@@ -110,6 +110,7 @@ CASE_SHOTS = {
     "case-fitout-whatsapp.html": "assets/img/results/fitout-whatsapp.jpg",
     "case-fitness-leads.html": "assets/img/results/fitness-leads.jpg",
     "case-fragrance-ecom.html": "assets/img/results/fragrance-ecom.jpg",
+    "case-ga4-ecom.html": "assets/img/results/ga4-ecom-2026.jpg",
 }
 
 

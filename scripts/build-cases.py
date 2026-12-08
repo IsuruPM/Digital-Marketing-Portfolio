@@ -348,9 +348,52 @@ CASES = [
             "What you are looking at: forty-three purchase campaigns with names blurred for confidentiality. The totals row reads AED 55,534.52 spent, a 2.24x average ROAS, 2,964 adds to cart and 360 website purchases. The export is lower-resolution, but the totals row stays legible.")],
  "result": "Forty-three campaigns holding a 2.24x average return is a portfolio result, not a single lucky winner: the spread from 2.0x to 5.47x is what lets spend move toward the sets that earn it. In fragrance, that discipline on creative and offer is the whole game.",
 },
+{
+ "slug": "case-ga4-ecom",
+ "stitle": "Year-on-year e-commerce performance in GA4",
+ "num": "Case 11",
+ "kicker": "GA4 · UAE e-commerce",
+ "title": "Two years of a Shopify store, read in GA4",
+ "tag": "GA4 · E-commerce analytics",
+ "cover": "assets/img/covers/ecom-google.svg",
+ "lede": "A full year-on-year read of a UAE Shopify store in GA4, 2025 against 2026, at the level of the individual product. The funnel got more efficient — a higher share of product views reached checkout — while traffic and average item value came down and revenue concentrated into a handful of SKUs. Brand, property and item IDs are blurred for client confidentiality.",
+ "desc": "A year-on-year GA4 e-commerce read of a UAE Shopify store: view-to-purchase up from 2.6% to 3.2% and add-to-cart from 10.8% to 13.3%, shown at the item level with the brand blurred.",
+ "facts": [("Source","GA4 e-commerce purchases, by Item ID"),
+           ("Market","United Arab Emirates · Shopify store"),
+           ("Compared","Full-year 2025 against 2026 year-to-date"),
+           ("Confidentiality","Brand, property and item IDs blurred")],
+ "stats": [("3.2%","View-to-purchase rate","Up from 2.6% a year earlier"),
+           ("13.3%","Add-to-cart rate","Up from 10.8%"),
+           ("≈24%","Cart-to-purchase","Held steady both years"),
+           ("69%","Revenue from top 5 items","Catalogue concentration, 2026")],
+ "brief": "The store had two years of GA4 data and no clear read on whether the money was being made more efficiently or just differently. The job was to compare 2025 against 2026 at the item level — views, adds to cart, purchases and revenue for every SKU — and say plainly what was improving, what was slipping, and which products deserve the budget.",
+ "did": ["Read the store at the item level in GA4 — items viewed, added to cart, purchased and revenue per SKU — rather than at the blended store total, so the mix could be seen.",
+         "Compared full-year 2025 against 2026 year-to-date on the same funnel, so the conversion rates were judged like for like instead of on raw totals.",
+         "Traced revenue concentration: the top five SKUs carry roughly two-thirds of item revenue, and one hero product held its place across both years — the catalogue the paid and email budget should defend.",
+         "Named the mix shift plainly — more purchases converting from fewer views, at a lower average item value — so the trade between volume and basket size was a decision, not a surprise."],
+ "shots": [("assets/img/results/ga4-ecom-2026.jpg",
+            "GA4 e-commerce purchases by Item ID for 2026 year to date, from a UAE Shopify store, with brand and item IDs blurred",
+            "GA4 · 2026 year-to-date",
+            "What you are looking at: GA4's e-commerce purchases report by Item ID for 1 January to 1 December 2026, with the brand, property and item IDs blurred for confidentiality. The totals row reads 38,124 items viewed, 5,057 added to cart, 1,208 purchased and AED 145,469.95 in item revenue — a 3.2% view-to-purchase rate and a 13.3% add-to-cart rate. December, historically the store's biggest month, is not yet in this window."),
+           ("assets/img/results/ga4-ecom-2025.jpg",
+            "GA4 e-commerce purchases by Item ID for the full 2025 calendar year, from a UAE Shopify store, with brand and item IDs blurred",
+            "GA4 · full-year 2025",
+            "What you are looking at: the same report for the full 2025 calendar year. The totals row reads 52,488 items viewed, 5,690 added to cart, 1,357 purchased and AED 233,438.35 in item revenue — a 2.6% view-to-purchase rate and a 10.8% add-to-cart rate. Fewer views in 2026 converted at a higher rate, which is the whole point of the comparison.")],
+ "table": {"head": ["Metric","2025 (full year)","2026 (year-to-date)","Change"],
+  "rows": [["Items viewed","52,488","38,124","−27%"],
+           ["Items added to cart","5,690","5,057","−11%"],
+           ["Items purchased","1,357","1,208","−11%"],
+           ["Item revenue","AED 233,438","AED 145,470","−38%"],
+           ["Add-to-cart rate","10.8%","13.3%","+2.5 pts"],
+           ["View-to-purchase rate","2.6%","3.2%","+0.6 pts"],
+           ["Cart-to-purchase rate","23.9%","23.9%","held"],
+           ["<strong>Revenue per item sold</strong>","<strong>AED 172</strong>","<strong>AED 120</strong>","<strong>−30%</strong>"]],
+  "note": "GA4 e-commerce purchases by Item ID. The 2026 window is 1 January to 1 December, roughly eleven months against a full 2025, so the rate rows — which do not depend on the length of the period — are the fair comparison."},
+ "result": "The headline totals fell, but the funnel underneath them improved: in 2026 a smaller volume of product views converted to purchase at 3.2% against 2.6% the year before, and the add-to-cart rate climbed from 10.8% to 13.3%. What moved was traffic and basket size — fewer views, at a lower average item value — not the store's ability to convert. With December, historically the biggest month, not yet in the 2026 column, this is already eleven months measured against twelve. Read this way, the work is the read itself: knowing that five SKUs carry two-thirds of revenue, and that the conversion engine is healthier than the top line suggests, is what tells you where the next dirham of media and email should go.",
+},
 ]
 
-ORDER = ["case-meta-leads","case-crm-closings","case-meta-ecom","case-google-ads","case-klaviyo","case-tiktok-leads","case-highered-leads","case-fitout-whatsapp","case-fitness-leads","case-fragrance-ecom"]
+ORDER = ["case-meta-leads","case-crm-closings","case-meta-ecom","case-google-ads","case-klaviyo","case-tiktok-leads","case-highered-leads","case-fitout-whatsapp","case-fitness-leads","case-fragrance-ecom","case-ga4-ecom"]
 BY_SLUG = {c["slug"]: c for c in CASES}
 
 NAV = """      <div class="has-menu">
@@ -700,8 +743,8 @@ def work_hub():
         {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE},
         {"@type": "ListItem", "position": 2, "name": "Work", "item": SITE + "work"}]}
 
-    desc = ("Ten digital marketing case studies by Isuru Marasinghe from live Meta, Google, TikTok and "
-            "Klaviyo accounts and a CRM in Dubai and the UAE: lead generation, e-commerce purchases and lifecycle, each with the platform report.")
+    desc = ("Eleven digital marketing case studies by Isuru Marasinghe from live Meta, Google, TikTok, "
+            "Klaviyo and GA4 accounts and a CRM in Dubai and the UAE: lead generation, e-commerce purchases, analytics and lifecycle, each with the platform report.")
     ld1 = json.dumps(items, indent=2)
     ld2 = json.dumps(crumbs, indent=2)
     return f"""<!doctype html>
@@ -757,7 +800,7 @@ def work_hub():
   <div class="wrap">
     <div class="sec-head reveal">
       <div class="t"><span class="num">Case studies</span><h1 id="work-title">Selected work and results</h1></div>
-      <p class="lede">Ten digital marketing case studies from live Meta, Google, TikTok and Klaviyo accounts and a CRM, mostly for brands in Dubai and across the UAE, spanning lead generation, e-commerce and lifecycle. Each opens a full write-up with the platform report behind it. Figures in USD unless marked AED, converted at the pegged 3.6725; client, account and campaign names are withheld or blurred for confidentiality.</p>
+      <p class="lede">Eleven digital marketing case studies from live Meta, Google, TikTok, Klaviyo and GA4 accounts and a CRM, mostly for brands in Dubai and across the UAE, spanning lead generation, e-commerce, analytics and lifecycle. Each opens a full write-up with the platform report behind it. Figures in USD unless marked AED, converted at the pegged 3.6725; client, account and campaign names are withheld or blurred for confidentiality.</p>
     </div>
     <div class="work">
 {tiles}
